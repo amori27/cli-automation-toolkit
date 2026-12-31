@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Ruff](https://img.shields.io/badge/code%20style-ruff-red)
 
-A production-grade Python CLI toolkit for file processing, data cleaning, and report generation. Built with Click and pandas, supporting stdin/stdout piping for seamless shell integration.
+A Python CLI toolkit for file processing, data cleaning, and report generation. Built with Click and pandas, supporting stdin/stdout piping for seamless shell integration.
 
 ---
 
